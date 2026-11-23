@@ -1,5 +1,6 @@
 #### Focus
 * [Together AI](https://www.together.ai/)
+* [Thinking Machines](https://jobs.ashbyhq.com/ThinkingMachines)
 * [Senior Deep Learning Software Engineer, Inference](https://jobs.nvidia.com/careers/job?pid=893391006400)
 * [Senior Inference Engineer, GPU Kernel Optimization](https://jobs.nvidia.com/careers/job/893396599937)
 * AI Systems, ML Infrastructure, Performance Engineering, or Accelerated Computing
