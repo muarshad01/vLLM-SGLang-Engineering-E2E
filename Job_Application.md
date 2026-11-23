@@ -1,5 +1,6 @@
 #### Focus
 * https://careers.amd.com/careers-home/jobs/93453?lang=en-us - Riyadh SA
+* https://careers.aramco.com/expat_uk/job/AIMLLLM-Systems-Engineer-Enterprise-AI-Platform-Engineer/857193423/ - Aramco SA
 * [Together AI](https://www.together.ai/)
 * [Thinking Machines](https://jobs.ashbyhq.com/ThinkingMachines)
 * [Senior Deep Learning Software Engineer, Inference](https://jobs.nvidia.com/careers/job?pid=893391006400)
