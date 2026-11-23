@@ -1,4 +1,5 @@
 #### Focus
+* https://careers.amd.com/careers-home/jobs/93453?lang=en-us - Riyadh SA
 * [Together AI](https://www.together.ai/)
 * [Thinking Machines](https://jobs.ashbyhq.com/ThinkingMachines)
 * [Senior Deep Learning Software Engineer, Inference](https://jobs.nvidia.com/careers/job?pid=893391006400)
