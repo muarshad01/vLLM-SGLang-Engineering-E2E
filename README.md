@@ -1,6 +1,6 @@
 ## Inference Engineer
 * [The only roadmap you need to become an Inference Engineer](https://www.youtube.com/shorts/FROQYloBOFg)
-* [Roadmap](https://inference-stack-webinar.vercel.app/pathway.pdf)
+* --> [Roadmap](https://inference-stack-webinar.vercel.app/pathway.pdf)
 * ~2/3 of AI Compute
 
 #### Four Steps
