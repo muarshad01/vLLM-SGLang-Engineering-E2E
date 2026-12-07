@@ -7,6 +7,9 @@ Riyadh, Saudi Arabia
 Engineering
 93453
 
+
+https://careers.aramco.com/expat_uk/job/AIMLLLM-Systems-Engineer-Enterprise-AI-Platform-Engineer/857193423/
+
 ```
 * https://jobs.gem.com/groq
 * Frontier labs
