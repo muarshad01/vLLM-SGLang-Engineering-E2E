@@ -1,4 +1,5 @@
 #### Focus
+* https://jobs.gem.com/groq
 * Frontier labs
 * https://careers.amd.com/careers-home/jobs/93453?lang=en-us - Riyadh SA
 * https://careers.aramco.com/expat_uk/job/AIMLLLM-Systems-Engineer-Enterprise-AI-Platform-Engineer/857193423/ - Aramco SA
