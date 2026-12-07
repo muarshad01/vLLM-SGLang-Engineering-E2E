@@ -1,4 +1,13 @@
 #### Focus
+```
+https://careers.amd.com/careers-home/jobs/93453?lang=en-us
+
+Forward Deployed Engineer (FDE) for AI and GenAI Inference Optimization
+Riyadh, Saudi Arabia
+Engineering
+93453
+
+```
 * https://jobs.gem.com/groq
 * Frontier labs
 * https://careers.amd.com/careers-home/jobs/93453?lang=en-us - Riyadh SA
