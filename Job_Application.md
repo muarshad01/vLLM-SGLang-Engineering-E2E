@@ -253,3 +253,15 @@ Location - Target base salary
 
 At Staff/Principal level, total compensation can be considerably higher, especially at NVIDIA, Microsoft and major AI companies.
 ```
+
+```
+
+Notable CUDA & Inference Roles in Canada
+
+• Software Engineer, GPU Inference — Cerebras Systems (Toronto, ON): Focuses on productionizing GPU inference serving stacks, vLLM runtimes, latency/throughput optimization, and multi-GPU/multi-node scaling; deep CUDA experience is valued alongside GPU systems work. You can view the Cerebras GPU Inference job listing on Jobs.ca for full role details.
+• Staff Software Engineer, GPU Inference & ML API – AI Inference — Cerebras Systems (Toronto, ON / Hybrid remote): Targets GPU kernel optimization, attention/GEMM tuning, operator fusion, and inference serving APIs (listed around $187K–$258K depending on level).
+• Staff Inference Engineer – AI — Thomson Reuters (Toronto, ON / Hybrid): Calls for hands-on GPU programming (CUDA preferred), TensorRT and ONNX Runtime, PyTorch/TensorFlow, and Python (listed around CA$127K–CA$236K).
+• Forward Deployed Engineer – Inference / AI — Nutanix (Vancouver, BC / Hybrid remote): Focuses on high-performance ML full-stack inference systems using Python, C++ or Go, concurrency, and API development (listed around $132K–$198K).
+• Senior Machine Learning Engineer (Toronto, ON / Remote): Includes CUDA kernel engineering, TensorRT/ONNX export, and Triton inference serving (listed around $165K–$225K).
+• AI Systems & GPU Software Roles — AMD (Markham & Waterloo, ON): Covers training/inference systems and performance optimization with GPU programming experience (CUDA, HIP, or Triton)
+```
