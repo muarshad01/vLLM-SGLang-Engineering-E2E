@@ -20,7 +20,10 @@ https://careers.aramco.com/expat_uk/job/AIMLLLM-Systems-Engineer-Enterprise-AI-P
 | [Senior Deep Learning Software Engineer, Inference](https://jobs.nvidia.com/careers/job?pid=893391006400) | | |
 | [Senior Inference Engineer, GPU Kernel Optimization](https://jobs.nvidia.com/careers/job/893396599937)
  | | |
-|[Title:  AI/ML/LLM Systems Engineer - Enterprise AI Platform Engineer - Aramco](https://careers.aramco.com/expat_uk/job/AIMLLLM-Systems-Engineer-Enterprise-AI-Platform-Engineer/857193423/)| Applied ||
+| [Title:  AI/ML/LLM Systems Engineer - Enterprise AI Platform Engineer - Aramco](https://careers.aramco.com/expat_uk/job/AIMLLLM-Systems-Engineer-Enterprise-AI-Platform-Engineer/857193423/)| Applied ||
+| [Title:  Computational Research Expert (AI Specialist)
+](https://careers.aramco.com/expat_uk/job/Computational-Research-Expert-%28AI-Specialist%29/857461823/) | Applied ||
+
 | [Aramco SA](https://careers.aramco.com/expat_uk/job/AIMLLLM-Systems-Engineer-Enterprise-AI-Platform-Engineer/857193423/) |||
 | [AMD - Riyadh SA](https://careers.amd.com/careers-home/jobs/93453?lang=en-us) |||
 | Frontier labs |||
