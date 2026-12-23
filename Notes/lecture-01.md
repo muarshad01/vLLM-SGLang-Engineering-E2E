@@ -43,6 +43,9 @@
 #### Continuous Batching
 * Static batching versus Continuous batching
 
+<p align="center">
+  <img src="https://github.com/muarshad01/vLLM-SGLang-Engineering-E2E/blob/main/images/lecture1/static-continuous-batching.png" width="600" height="500" />
+</p>
 
 #### Arithmetic Intensity
 * For [H100](https://github.com/muarshad01/Kernel-Engg/blob/main/H100.md)
