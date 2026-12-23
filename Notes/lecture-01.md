@@ -28,3 +28,7 @@
 * 1 User chat = 2,500 tokens
 * 1 token KV Cache size = 128 KB
 * $\frac{54 GB}{2500 \times 128 KB} = \frac{54GB}{320KB(KB)} = \frac{54GB}{320MB}=\frac{54GB}{.3GB} = ~160$
+
+<p align="center">
+  <img src="https://github.com/muarshad01/vLLM-SGLang-Engineering-E2E/blob/main/images/lecture1/more-users.png" width="600" height="500" />
+</p>
