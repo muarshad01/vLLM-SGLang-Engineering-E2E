@@ -14,6 +14,6 @@
 | 1 Block ||
 |---|---|
 | 16 tokens |
-| 16 x 128 kb = about (2k)kB ~ 2 MB |
+| 16 x 128 kB = (2k)kB ~ 2 MB |
  
 
