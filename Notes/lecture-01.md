@@ -41,3 +41,9 @@
 * 30:00
 
 #### Continuous Batching
+* Static batching versus Continuous batching
+
+
+#### 8B parameter model (FP16 - 2 bytes)
+
+* For H100, $AI = \frac{FLOPs}{Bytes} = \frac{989 TFLOPs}{3.35 TB/s} = 295$ 
