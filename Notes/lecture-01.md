@@ -6,7 +6,7 @@
 * [Models](https://github.com/muarshad01/5D-Parallelism/blob/main/models.md)
 
 <p align="center">
-  <img src="https://github.com/muarshad01/vLLM-SGLang-Engineering-E2E/blob/main/images/lecture1/running-example.png" width="500" height="400" />
+  <img src="https://github.com/muarshad01/vLLM-SGLang-Engineering-E2E/blob/main/images/lecture1/running-example.png" width="600" height="500" />
 </p>
 
 * 12:00
