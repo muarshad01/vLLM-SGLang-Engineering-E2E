@@ -34,10 +34,10 @@
 ***
 
 #### Part 1: Inside both engines
-| Lecture | Notes | Date |
-|---|---|---|
-| Lecture 1: vLLM architecture and the request lifecycle | ||
-| Lecture 2: SGLang architecture: frontend language and the SRT runtime |||
+| Lecture | Notes | Date | Status |
+|---|---|---|---|
+| Lecture 1: vLLM architecture and the request lifecycle | | Dec 23, 2026 ||
+| Lecture 2: SGLang architecture: frontend language and the SRT runtime ||||
 
 #### Part 2: Serving on each
 | Lecture | Notes | Date |
