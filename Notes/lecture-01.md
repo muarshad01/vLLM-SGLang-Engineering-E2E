@@ -27,4 +27,4 @@
 #### Users
 * 1 User chat = 2,500 tokens
 * 1 token KV Cache size = 128 KB
-* $\frac{54 ~GB}{2500 \times 128 KB} = \frac{54~GB}{320KB(KB)} = \frac{54~GB}{320MB}=\frac{54~GB}{.3GB} ~160$
+* $\frac{54 GB}{2500 \times 128 KB} = \frac{54GB}{320KB(KB)} = \frac{54GB}{320MB}=\frac{54GB}{.3GB} ~160$
