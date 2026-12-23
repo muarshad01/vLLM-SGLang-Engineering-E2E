@@ -11,6 +11,8 @@
 
 * 12:00
 #### PagedAttention Continuous and Batching
+* Paged Attention (vLLM paper): Better name is `Paged KV cache`
+* Radix Attention (SGLang paper): Better name is `Radix KV cache`
 * KV cache size for 1 token = 128 KB
 
 | 1 Block ||
@@ -22,3 +24,7 @@
 * Total blocks = $\frac{54 GB}{2MB}=27K$
 * Every user chat has 8,192 tokens = ($\frac{8,192}{16}=512$ blocks allocated per user)
 
+#### Users
+* 1 User chat = 2,500 tokens
+* 1 token KV Cache size = 128 KB
+* $\frac{54 ~GB}{2500 \times 128 KB} = \frac{54~GB}{320KB(KB)} = \frac{54~GB}{320MB}=\frac{54~GB}{.3GB} ~160$
