@@ -20,4 +20,5 @@
 
 * Total KV Memory = 54 GB
 * Total blocks = $\frac{54 GB}{2MB}=27K$
+* Every user chat has 8,192 tokens = ($\frac{8,192}{16}=512$ blocks allocated per user)
 
