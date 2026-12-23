@@ -36,38 +36,38 @@
 #### Part 1: Inside both engines
 | Lecture | Notes | Date | Status |
 |---|---|---|---|
-| Lecture 1: vLLM architecture and the request lifecycle | | Dec 23, 2026 ||
-| Lecture 2: SGLang architecture: frontend language and the SRT runtime ||||
+| Lecture 1: vLLM architecture and the request lifecycle | [Notes](https://github.com/muarshad01/vLLM-SGLang-Engineering-E2E/blob/main/Notes/lecture-01.md) | Dec 23, 2026 | In Progress|
+| Lecture 2: SGLang architecture: frontend language and the SRT runtime | [Notes](https://github.com/muarshad01/vLLM-SGLang-Engineering-E2E/blob/main/Notes/lecture-02.md) | | |
 
 #### Part 2: Serving on each
 | Lecture | Notes | Date |
 |---|---|---|
-| Lecture 3: Serving with vLLM | ||
-| Lecture 4: Serving with SGLang | ||
+| Lecture 3: Serving with vLLM | [Notes](https://github.com/muarshad01/vLLM-SGLang-Engineering-E2E/blob/main/Notes/lecture-03.md)||
+| Lecture 4: Serving with SGLang | [Notes](https://github.com/muarshad01/vLLM-SGLang-Engineering-E2E/blob/main/Notes/lecture-04.md)||
 
 #### Part 3: Measure, then tune
 | Lecture | Date ||
 |---|---|---|
-| Lecture 5: Benchmarking both engines with one harness | ||
-| Lecture 6: vLLM performance engineering | ||
+| Lecture 5: Benchmarking both engines with one harness | [Notes](https://github.com/muarshad01/vLLM-SGLang-Engineering-E2E/blob/main/Notes/lecture-05.md)||
+| Lecture 6: vLLM performance engineering | [Notes](https://github.com/muarshad01/vLLM-SGLang-Engineering-E2E/blob/main/Notes/lecture-06.md)||
 
 
 #### Part 4: Tune, quantize, fit
 | Lecture | Date ||
 |---|---|---|
-| Lecture 7: SGLang performance engineering | ||
-| Lecture 8: Quantization and memory engineering on both engines | ||
+| Lecture 7: SGLang performance engineering | [Notes](https://github.com/muarshad01/vLLM-SGLang-Engineering-E2E/blob/main/Notes/lecture-07.md)||
+| Lecture 8: Quantization and memory engineering on both engines | [Notes](https://github.com/muarshad01/vLLM-SGLang-Engineering-E2E/blob/main/Notes/lecture-08.md)||
 
 #### Part 5: Scale and speculate
 | Lecture | Date ||
 |---|---|---|
-| Lecture 9: Multi-GPU and mixture-of-experts serving | ||
-| Lecture 10: Speculative decoding and disaggregated prefill and decode | ||
+| Lecture 9: Multi-GPU and mixture-of-experts serving | [Notes](https://github.com/muarshad01/vLLM-SGLang-Engineering-E2E/blob/main/Notes/lecture-09.md)||
+| Lecture 10: Speculative decoding and disaggregated prefill and decode | [Notes](https://github.com/muarshad01/vLLM-SGLang-Engineering-E2E/blob/main/Notes/lecture-10.md)||
 
 #### Part 6: Production and the choice
 | Lecture | Date ||
 |---|---|---|
-| Lecture 11: Production: routers, Kubernetes, metrics and cost | ||
-| Lecture 12: Choosing, migrating, extending, and the capstone | ||
+| Lecture 11: Production: routers, Kubernetes, metrics and cost | [Notes](https://github.com/muarshad01/vLLM-SGLang-Engineering-E2E/blob/main/Notes/lecture-11.md)||
+| Lecture 12: Choosing, migrating, extending, and the capstone | [Notes](https://github.com/muarshad01/vLLM-SGLang-Engineering-E2E/blob/main/Notes/lecture-12.md)||
 
 ***
