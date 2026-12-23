@@ -46,4 +46,4 @@
 
 #### 8B parameter model (FP16 - 2 bytes)
 
-* For H100, $AI = \frac{FLOPs}{Bytes} = \frac{989 TFLOPs}{3.35 TB/s} = 295$ 
+* For H100, $AI = \frac{FLOPs}{Bytes} = \frac{989 ~TFLOPs}{3.35 ~TB/s} = 295$ 
