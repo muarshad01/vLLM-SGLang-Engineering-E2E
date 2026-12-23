@@ -46,5 +46,5 @@
 
 #### 8B parameter model (FP16 - 2 bytes)
 
-* [H100](https://github.com/muarshad01/Kernel-Engg/blob/main/H100.md)
-* $AI = \frac{FLOPs/s}{Bytes/s} = \frac{989 ~TFLOPs}{3.35 ~TB/s} = 295$ 
+* For [H100](https://github.com/muarshad01/Kernel-Engg/blob/main/H100.md), $AI = \frac{FLOPs/s}{Bytes/s} = \frac{989 ~TFLOPs}{3.35 ~TB/s} = 295$
+* 
