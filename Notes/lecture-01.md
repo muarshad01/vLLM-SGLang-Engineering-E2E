@@ -11,3 +11,9 @@
 
 * 12:00
 #### PagedAttention Continuous and Batching
+|||
+|---|---|
+| 16 tokens | 1 block |
+|           | 16 x 128 kb = about (2k)kB ~ 2 MB |
+ 
+
