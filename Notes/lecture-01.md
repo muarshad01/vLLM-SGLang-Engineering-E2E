@@ -80,7 +80,9 @@ engine = LLM(
 )
 ```
 
-* Setting max_model_len=4096 caps the maximum total sequence length (input prompt + generated output tokens) per request at 4,096 tokens, overriding a model's larger native context window during serving
-* In vLLM, max_num_seqs=256 sets the upper cap on how many sequences can be in the active running batch at once—it's a ceiling (and a common default), not a guarantee that the GPU will actually run 256 concurrent streams.
+* Setting `max_model_len=4096` caps the maximum total sequence length (input prompt + generated output tokens) per request at 4,096 tokens.
+* In vLLM, `max_num_seqs=256` sets the upper cap on how many sequences can be in the active running batch at once—it's a ceiling (and a common default), not a guarantee that the GPU will actually run 256 concurrent streams.
 
-*** 2:15:00
+*** 
+
+* 2:25:00
