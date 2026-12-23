@@ -63,3 +63,10 @@
 
 #### Code
 
+```
+https://huggingface.co/settings/tokens.
+
+Email: 
+Pwd: T..e...8.
+```
+
