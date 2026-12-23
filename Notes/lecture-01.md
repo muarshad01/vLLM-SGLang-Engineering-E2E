@@ -19,5 +19,5 @@
 | 16 x 128 kB = (2k)kB ~ 2 MB |
 
 * Total KV Memory = 54 GB
-* Total blocks = $frac{54 GB}{2MB}=27K$
+* Total blocks = $\frac{54 GB}{2MB}=27K$
 
