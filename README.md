@@ -36,7 +36,7 @@
 #### Part 1: Inside both engines
 | Lecture | Notes | Date | Status |
 |---|---|---|---|
-| Lecture 1: vLLM architecture and the request lifecycle | [Notes](https://github.com/muarshad01/vLLM-SGLang-Engineering-E2E/blob/main/Notes/lecture-01.md) | Dec 23, 2026 | In Progress|
+| Lecture 1: vLLM architecture and the request lifecycle | [Notes](https://github.com/muarshad01/vLLM-SGLang-Engineering-E2E/blob/main/Notes/lecture-01.md) | Dec 23, 2026 | :white_check_mark: |
 | Lecture 2: SGLang architecture: frontend language and the SRT runtime | [Notes](https://github.com/muarshad01/vLLM-SGLang-Engineering-E2E/blob/main/Notes/lecture-02.md) | | |
 
 #### Part 2: Serving on each
