@@ -52,4 +52,4 @@
   * $AI = \frac{FLOPs}{Bytes} = \frac{2 \times 8B \times N}{16 ~GB } = N = \text{batch size}$
 
 * For Llama3.1 8B (FP16 - 2 bytes) [Models](https://github.com/muarshad01/5D-Parallelism/blob/main/models.md), 1 user, 1 forward pass:
-  * $AI = \frac{FLOPs}{Bytes} = \frac{2 \times 8B \times N}{16 ~GB + 54 GB (KV ~Cache)} = \frac{N}{5}$
+  * $AI = \frac{FLOPs}{Bytes} = \frac{16B \times N}{16 ~GB + 54 GB (KV ~Cache)} = \frac{16B \times N}{70 ~GB} = \frac{N}{5}$
