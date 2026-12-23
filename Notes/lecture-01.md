@@ -9,7 +9,10 @@
   <img src="https://github.com/muarshad01/vLLM-SGLang-Engineering-E2E/blob/main/images/lecture1/running-example.png" width="600" height="500" />
 </p>
 
+***
+
 * 12:00
+
 #### PagedAttention Continuous and Batching
 * Paged Attention (vLLM paper): Better name is `Paged KV cache`
 * Radix Attention (SGLang paper): Better name is `Radix KV cache`
@@ -32,3 +35,9 @@
 <p align="center">
   <img src="https://github.com/muarshad01/vLLM-SGLang-Engineering-E2E/blob/main/images/lecture1/more-users.png" width="600" height="500" />
 </p>
+
+***
+
+* 30:00
+
+#### Continuous Batching
