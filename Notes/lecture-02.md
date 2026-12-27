@@ -8,7 +8,7 @@
 |   | vLLM | SGLang |
 |---|---|---|
 | slot          | K,V -> 16 tokens -> 32 layers      | K,V -> 1 token -> 32 layers |
-| mapping table | `block_table`; `prefix_hash_table` | `req_to_table` |
+| mapping table | `block_table`; `prefix_hash_table` | `req_to_table`; `Radix tree` |
 | Memory        | 128 KB x 16 = 2MB                  | 128 KB|
 
 ***
