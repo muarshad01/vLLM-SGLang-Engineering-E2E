@@ -6,5 +6,5 @@
 
 | Model ||
 |---|---|
-| vLLM   | K,V -> 16 tokens -> 32 layers|
-| SGLang | K,V -> 01 tokens -> 32 layers|
+| vLLM   | K,V -> 16 tokens -> 32 layers |
+| SGLang | K,V -> 1 token -> 32 layers |
