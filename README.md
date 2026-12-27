@@ -53,10 +53,10 @@
 
 
 #### Part 4: Tune, quantize, fit
-| Lecture | Date ||
-|---|---|---|
-| Lecture 7: SGLang performance engineering | [Notes](https://github.com/muarshad01/vLLM-SGLang-Engineering-E2E/blob/main/Notes/lecture-07.md)||
-| Lecture 8: Quantization and memory engineering on both engines | [Notes](https://github.com/muarshad01/vLLM-SGLang-Engineering-E2E/blob/main/Notes/lecture-08.md)||
+| Lecture | Notes | Date | Status |
+|---|---|---|---|
+| Lecture 7: SGLang performance engineering | [Notes](https://github.com/muarshad01/vLLM-SGLang-Engineering-E2E/blob/main/Notes/lecture-07.md) | Dec 27, 2026 | In Progress |
+| Lecture 8: Quantization and memory engineering on both engines | [Notes](https://github.com/muarshad01/vLLM-SGLang-Engineering-E2E/blob/main/Notes/lecture-08.md)|||
 
 #### Part 5: Scale and speculate
 | Lecture | Date ||
