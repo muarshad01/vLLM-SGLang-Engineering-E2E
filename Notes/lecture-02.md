@@ -2,9 +2,10 @@
 
 * 12:00
 
-* 1 Token = 128 KB
+
 
 #### Llama 3.1 8B has 32 decoder layers
+* 1 Token = 128 KB
 
 | vLLM | SGLang |
 |---|---|
