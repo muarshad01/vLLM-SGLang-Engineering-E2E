@@ -4,7 +4,7 @@
 
 * LLama3.1 8B
 
-| Model |||
-|---|---|---|
-| vLLM   | K,V -> 16 tokens -> 32 layers | Block_table |
-| SGLang | K,V -> 1 token -> 32 layers | req_to_table |
+| vLLM | SGLang |
+|---|---|
+| K,V -> 16 tokens -> 32 layers | K,V -> 1 token -> 32 layers |
+| block_table || req_to_table |
