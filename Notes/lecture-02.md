@@ -13,4 +13,16 @@
 | mapping table | block_table                   | req_to_table |
 | Memory        | 128 KB x 16 = 2MB             | 128 KB|
 
-* 40:00
+***
+
+* 45:00
+
+* `loc x`: how many users are using that node?
+* `used t: 4` means used 4 steps ago (lesser thae time means, more recenlty used.)
+
+***
+
+* 1:00:00
+
+***
+
