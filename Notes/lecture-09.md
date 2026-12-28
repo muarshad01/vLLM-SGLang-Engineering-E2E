@@ -41,11 +41,14 @@ $$
   <img src="https://github.com/muarshad01/vLLM-SGLang-Engineering-E2E/blob/main/images/lecture9/one-expert.png" width="500" height="400" />
 </p>
 
-```
-1 expert = 3 x 768 x 2048
-total trainable parameters = 128 x 3 x 768 x 2048 = 604 M
-During inference = 8 x 3 x 768 x 2048 = 38 M
 
+```
+      1 expert parameters =    1 (experts) x (3 x 768 x 2048) = 4,718,592 = 4.7 M
+Total trainable parameters = 128 (experts) x (3 x 768 x 2048) = 604 M
+During inference parameters =  8 (experts) x (3 x 768 x 2048) =  38 M
+```
+
+```
 Qwen3-30B - 30.5 B
 604 M x 48 (layers) = 29 B
  38 M x 48 (layers) = 1.8 B
