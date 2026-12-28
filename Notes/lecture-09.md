@@ -5,3 +5,8 @@
 $$
 2,048 \rightarrow \underbrace{Router \rightarrow experts \rightarrow \text{weighted sum}}_{MLP \rightarrow MoE } \rightarrow 2,048
 $$
+
+<p align="center">
+  <img src="https://github.com/muarshad01/vLLM-SGLang-Engineering-E2E/blob/main/images/lecture9/moe.png" width="500" height="400" />
+</p>
+
