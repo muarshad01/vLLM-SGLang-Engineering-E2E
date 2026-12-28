@@ -31,3 +31,11 @@ $$
 $$
  1 \times 2,048(d_{model}) \rightarrow 2,048 \times 128(\text{experts}) \rightarrow 1 \times 128 (\text{logits}) \rightarrow \text{softmax (probabilities)} \rightarrow \text{select top 8 from this} -> \text{normalize sum}
 $$
+
+#### Expert
+
+<p align="center">
+  <img src="https://github.com/muarshad01/vLLM-SGLang-Engineering-E2E/blob/main/images/lecture9/one-expert.png" width="500" height="400" />
+</p>
+
+
