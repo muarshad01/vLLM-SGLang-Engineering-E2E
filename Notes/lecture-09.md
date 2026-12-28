@@ -52,7 +52,13 @@ Total trainable parameters/layer in MoE = 128 (experts) x (3 x 768 x 2048) = 604
 ```
 Total trainable parameters in MoE = 604 M x 48 (layers) =  29 B
       During inference parameters =  38 M x 48 (layers) = 1.8 B
+
 We can see out of 30.5B total params 29B goes to MLP. Rest of the archiecture has only about 1.5B parameters. 
 Therefore, total parameters actively used = 1.8 B + 1.5 B ~ 3.3B out of total of 30.5B
 ```
+
+***
+
+* 45:00
+
 
