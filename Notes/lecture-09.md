@@ -11,7 +11,8 @@
 </p>
 
 * $d_{model} = 2,048$
-* MLP Layers = 128
+* MLP Layers = 128 (experts)
+* Number of parameters in router = $2,048 \times 128$
 
 
 $$
