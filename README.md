@@ -59,10 +59,10 @@
 | Lecture 08: Quantization and memory engineering on both engines | [Notes](https://github.com/muarshad01/vLLM-SGLang-Engineering-E2E/blob/main/Notes/lecture-08.md) | Dec 27, 2026 | :white_check_mark: |
 
 #### Part 5: Scale and speculate
-| Lecture | Date ||
-|---|---|---|
-| Lecture 09: Multi-GPU and mixture-of-experts (MoE) serving | [Notes](https://github.com/muarshad01/vLLM-SGLang-Engineering-E2E/blob/main/Notes/lecture-09.md)||
-| Lecture 10: Speculative decoding and disaggregated prefill and decode (PD disaggregation) | [Notes](https://github.com/muarshad01/vLLM-SGLang-Engineering-E2E/blob/main/Notes/lecture-10.md)||
+| Lecture | Notes | Date | Status| 
+|---|---|---|---|
+| Lecture 09: Multi-GPU and mixture-of-experts (MoE) serving | [Notes](https://github.com/muarshad01/vLLM-SGLang-Engineering-E2E/blob/main/Notes/lecture-09.md) | Dec 28 | In Progress|
+| Lecture 10: Speculative decoding and disaggregated prefill and decode (PD disaggregation) | [Notes](https://github.com/muarshad01/vLLM-SGLang-Engineering-E2E/blob/main/Notes/lecture-10.md)|||
 
 #### Part 6: Production and the choice
 | Lecture | Date ||
