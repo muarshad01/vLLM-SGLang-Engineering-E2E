@@ -1,4 +1,6 @@
 ## Lecture 09: Multi-GPU and mixture-of-experts (MoE) serving
+
+#### [Model](https://github.com/muarshad01/5D-Parallelism/blob/main/models.md)
 * Qwen3-30B-A3B, on H100 GPUs
 * A3B: Activated 3B
 
