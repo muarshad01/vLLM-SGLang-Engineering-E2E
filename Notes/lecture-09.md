@@ -6,6 +6,9 @@
 
 ***
 
+* $d_{model} = 2,048$
+* MLP Layers = 128
+
 $$
 2,048 \rightarrow \underbrace{Router \rightarrow experts \rightarrow \text{weighted sum}}_{MLP \rightarrow MoE } \rightarrow 2,048
 $$
