@@ -39,4 +39,16 @@ $$
   <img src="https://github.com/muarshad01/vLLM-SGLang-Engineering-E2E/blob/main/images/lecture9/one-expert.png" width="500" height="400" />
 </p>
 
+```
+1 expert = 3 x 768 x 2048
+total trainable parameters = 128 x 3 x 768 x 2048 = 604 M
+During inference = 8 x 3 x 768 x 2048 = 38 M
+
+Qwen3-30B - 30.5 B
+604 M x 48 (layers) = 29 B
+ 38 M x 48 (layers) = 1.8 B
+Resit is about 1.5 B
+
+total parameters used= 1.8B + 1.5 B ~ 3.3B
+```
 
