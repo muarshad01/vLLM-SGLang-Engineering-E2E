@@ -43,17 +43,16 @@ $$
 
 
 ```
-      1 expert parameters =    1 (experts) x (3 x 768 x 2048) = 4,718,592 = 4.7 M
-Total trainable parameters/layer = 128 (experts) x (3 x 768 x 2048) = 604 M
-During inference parameters =  8 (experts) x (3 x 768 x 2048) =  38 M
+                    1 expert parameters =   1 (experts) x (3 x 768 x 2048) = 4,718,592 = 4.7 M
+Total trainable parameters/layer in MoE = 128 (experts) x (3 x 768 x 2048) = 604 M 
+            During inference parameters =   8 (experts) x (3 x 768 x 2048) =  38 M
 ```
 
 #### Qwen3-30B-A3B, on H100 GPUs - 30.5B
 ```
-Total trainable parameters  = 604 M x 48 (layers) = 29 B
-We can see out of 30.5B params 29B goes to MLP. Rest is about 1.5B parameters. 
-
-During inference parameters =  38 M x 48 (layers) = 1.8 B
-total parameters used = 1.8 B + 1.5 B ~ 3.3B
+Total trainable parameters in MoE = 604 M x 48 (layers) =  29 B
+      During inference parameters =  38 M x 48 (layers) = 1.8 B
+We can see out of 30.5B total params 29B goes to MLP. Rest of the archiecture has only about 1.5B parameters. 
+Therefore, total parameters actively used = 1.8 B + 1.5 B ~ 3.3B out of total of 30.5B
 ```
 
