@@ -19,7 +19,7 @@
 ***
 
 * Activation-aware Weight Quantization (AWQ)
-* G-PTQ - Post-Training Quantization (PTQ) for Generative Pre-trained Transformers
+* G-PTQ - Post-Training Quantization (PTQ) for Generative Pre-trained Transformers (GPT)
 
 ***
 
