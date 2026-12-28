@@ -57,6 +57,11 @@ We can see out of 30.5B total params 29B goes to MLP. Rest of the archiecture ha
 Therefore, total parameters actively used = 1.8 B + 1.5 B ~ 3.3B out of total of 30.5B
 ```
 
+
+<p align="center">
+  <img src="[oe-parallel-1.png](https://github.com/muarshad01/vLLM-SGLang-Engineering-E2E/blob/main/images/lecture9/604M-analysisi.png" width="500" height="400" />
+</p>
+
 ***
 
 * 45:00
@@ -69,3 +74,7 @@ Therefore, total parameters actively used = 1.8 B + 1.5 B ~ 3.3B out of total of
   <img src="https://github.com/muarshad01/vLLM-SGLang-Engineering-E2E/blob/main/images/lecture9/moe-parallel-2.png" width="500" height="400" />
 </p>
 
+
+<p align="center">
+  <img src="https://github.com/muarshad01/vLLM-SGLang-Engineering-E2E/blob/main/images/lecture9/moe-chats.png" width="500" height="400" />
+</p>
