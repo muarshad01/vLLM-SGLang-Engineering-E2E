@@ -62,7 +62,7 @@
 | Lecture | Date ||
 |---|---|---|
 | Lecture 9: Multi-GPU and mixture-of-experts (MoE) serving | [Notes](https://github.com/muarshad01/vLLM-SGLang-Engineering-E2E/blob/main/Notes/lecture-09.md)||
-| Lecture 10: Speculative decoding and disaggregated prefill and decode | [Notes](https://github.com/muarshad01/vLLM-SGLang-Engineering-E2E/blob/main/Notes/lecture-10.md)||
+| Lecture 10: Speculative decoding and disaggregated prefill and decode (PD disaggregation) | [Notes](https://github.com/muarshad01/vLLM-SGLang-Engineering-E2E/blob/main/Notes/lecture-10.md)||
 
 #### Part 6: Production and the choice
 | Lecture | Date ||
