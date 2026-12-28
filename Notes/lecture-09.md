@@ -12,6 +12,7 @@
 
 * $d_{model} = 2,048$
 * MLP Layers = 128 (parallel experts)
+* MoE = 128 experts
 * Number of parameters in router = $2,048 \times 128$
 
 
@@ -25,4 +26,7 @@ $$
 
 ***
 
-
+#### Router
+$$
+ 1 \times 2,048(d_{model}) \rightarrow 2,048 \times 128(\text{experts}) \rightarrow 1 \times 128 (\text{logits}) \rightarrow \text{softmax (probabilities)} \rightarrow \text{select top 8 from this} -> \text{normalize sum}
+$$
