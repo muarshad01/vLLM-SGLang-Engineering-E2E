@@ -56,7 +56,7 @@
 | Lecture | Notes | Date | Status |
 |---|---|---|---|
 | Lecture 7: SGLang performance engineering | [Notes](https://github.com/muarshad01/vLLM-SGLang-Engineering-E2E/blob/main/Notes/lecture-07.md) |  |  |
-| Lecture 8: Quantization and memory engineering on both engines | [Notes](https://github.com/muarshad01/vLLM-SGLang-Engineering-E2E/blob/main/Notes/lecture-08.md) | Dec 27, 2026 | In Progress |
+| Lecture 8: Quantization and memory engineering on both engines | [Notes](https://github.com/muarshad01/vLLM-SGLang-Engineering-E2E/blob/main/Notes/lecture-08.md) | Dec 27, 2026 | :white_check_mark: |
 
 #### Part 5: Scale and speculate
 | Lecture | Date ||
