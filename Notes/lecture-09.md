@@ -51,7 +51,7 @@ Total trainable parameters/layer in MoE = 128 (experts) x (3 x 768 x 2,048) = 60
             During inference parameters =   8 (experts) x (3 x 768 x 2,048) =  38 M
 ```
 
-#### Qwen3-30B-A3B, on H100 GPUs - 30.5B
+#### [Qwen3-30B-A3B](https://huggingface.co/Qwen/Qwen3-30B-A3B), on H100 GPUs
 ```
 Total trainable parameters in MoE = 604 M x 48 (layers) =  29 B
       During inference parameters =  38 M x 48 (layers) = 1.8 B
