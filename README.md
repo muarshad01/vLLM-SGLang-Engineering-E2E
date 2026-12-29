@@ -61,7 +61,7 @@
 #### Part 5: Scale and speculate
 | Lecture | Notes | Date | Status| 
 |---|---|---|---|
-| Lecture 09: Multi-GPU and mixture-of-experts (MoE) serving | [Notes](https://github.com/muarshad01/vLLM-SGLang-Engineering-E2E/blob/main/Notes/lecture-09.md) | Dec 28, 2026 | In Progress|
+| Lecture 09: Multi-GPU and mixture-of-experts (MoE) serving | [Notes](https://github.com/muarshad01/vLLM-SGLang-Engineering-E2E/blob/main/Notes/lecture-09.md) | Dec 28, 2026 | :white_check_mark: |
 | Lecture 10: Speculative decoding and disaggregated prefill and decode (PD disaggregation) | [Notes](https://github.com/muarshad01/vLLM-SGLang-Engineering-E2E/blob/main/Notes/lecture-10.md)|||
 
 #### Part 6: Production and the choice
