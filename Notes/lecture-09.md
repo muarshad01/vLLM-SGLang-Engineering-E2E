@@ -3,6 +3,8 @@
 #### [Model](https://github.com/muarshad01/5D-Parallelism/blob/main/models.md)
 * Qwen3-30B-A3B, on H100 GPUs
 * A3B: Activated 3B
+* 48 layers, 32 query / 4 KV GQA heads,
+* 128 total experts (8 active per token)
 
 ***
 
