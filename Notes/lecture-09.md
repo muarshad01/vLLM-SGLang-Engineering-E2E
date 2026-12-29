@@ -84,7 +84,7 @@ Therefore, total parameters actively used = 1.8 B + 1.5 B ~ 3.3B out of total of
 
 ***
 
-* 1:20:00
+* 1:30:00
 
 
 
