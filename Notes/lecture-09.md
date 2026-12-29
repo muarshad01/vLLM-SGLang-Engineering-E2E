@@ -90,7 +90,7 @@ Therefore, total parameters actively used = 1.8 B + 1.5 B ~ 3.3B out of total of
 
 #### EPLB
 * Hot Expert
-* Cold Exper
+* Cold Expert
 * Exper Parallelism Load Balancing (EPLB)
 
 ***
