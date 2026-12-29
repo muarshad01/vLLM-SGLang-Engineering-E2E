@@ -1,4 +1,4 @@
-## Lecture 09: Multi-GPU and mixture-of-experts (MoE) serving
+## Lecture 09: Multi-GPU and Mixture-of-Experts (MoE) Serving
 
 #### [Model](https://github.com/muarshad01/5D-Parallelism/blob/main/models.md)
 * [Qwen3-30B-A3B](https://huggingface.co/Qwen/Qwen3-30B-A3B)
