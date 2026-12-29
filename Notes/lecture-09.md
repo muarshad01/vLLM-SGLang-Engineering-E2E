@@ -1,9 +1,10 @@
 ## Lecture 09: Multi-GPU and mixture-of-experts (MoE) serving
 
 #### [Model](https://github.com/muarshad01/5D-Parallelism/blob/main/models.md)
-* Qwen3-30B-A3B -  30.5B total parameters
-* Activated 3B (A3B) - 3.3B activated per forward pass
-* 48 layers, 32 query / 4 KV GQA heads,
+* [Qwen3-30B-A3B](https://huggingface.co/Qwen/Qwen3-30B-A3B)
+* Number of Parameters: 30.5B in total and 3.3B activated (A3B)
+* 48 layers
+* Number of Attention Heads (GQA): 32 for Q and 4 for KV
 * 128 total experts (8 active per token)
 
 ***
