@@ -9,6 +9,15 @@
   <img src="https://github.com/muarshad01/vLLM-SGLang-Engineering-E2E/blob/main/images/lecture1/running-example.png" width="600" height="500" />
 </p>
 
+$$
+\begin{align}
+\text{KV Cache per token} &= l  \times \underbrace{n_{heads} \times d_{head}}_{d_{model}} \times 2 (\text{KV Cache}) \times 2(BF16)\\
+                                  &= 32 \times 1 \times \underbrace{8 \times 128}_{d_{model}} \times 2 \times 2\\
+                                  &= 128 KB
+\end{align}
+$$
+
+
 ***
 
 * 12:00
