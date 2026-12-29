@@ -46,9 +46,9 @@ $$
 
 
 ```
-                    1 expert parameters =   1 (experts) x (3 x 768 x 2048) = 4,718,592 = 4.7 M
-Total trainable parameters/layer in MoE = 128 (experts) x (3 x 768 x 2048) = 604 M 
-            During inference parameters =   8 (experts) x (3 x 768 x 2048) =  38 M
+                    1 expert parameters =   1 (experts) x (3 x 768 x 2,048) = 4,718,592 = 4.7 M
+Total trainable parameters/layer in MoE = 128 (experts) x (3 x 768 x 2,048) = 604 M 
+            During inference parameters =   8 (experts) x (3 x 768 x 2,048) =  38 M
 ```
 
 #### Qwen3-30B-A3B, on H100 GPUs - 30.5B
