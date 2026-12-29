@@ -88,3 +88,9 @@ Therefore, total parameters actively used = 1.8 B + 1.5 B ~ 3.3B out of total of
 
 * [DeeEP Library](https://github.com/deepseek-ai/DeepEP)
 
+#### EPLB
+* Hot Expert
+* Cold Exper
+* Exper Parallelism Load Balancing (EPLB)
+
+* 1:40:00
