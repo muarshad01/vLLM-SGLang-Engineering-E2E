@@ -81,3 +81,10 @@ Therefore, total parameters actively used = 1.8 B + 1.5 B ~ 3.3B out of total of
 <p align="center">
   <img src="https://github.com/muarshad01/vLLM-SGLang-Engineering-E2E/blob/main/images/lecture9/moe-chats.png" width="500" height="400" />
 </p>
+
+***
+
+* 1:08:00
+
+
+
