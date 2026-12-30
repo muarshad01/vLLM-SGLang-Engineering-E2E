@@ -33,6 +33,13 @@
 
 ***
 
+#### Part 0: 
+| Lecture | Notes | Date | Status |
+|---|---|---|---|
+| Lecture 00: How LLM inference works on a GPU | [Notes](https://github.com/muarshad01/vLLM-SGLang-Engineering-E2E/blob/main/Notes/lecture-00.md) | Dec xx, 2026 | xxx |
+
+***
+
 #### Part 1: Inside both engines
 | Lecture | Notes | Date | Status |
 |---|---|---|---|
