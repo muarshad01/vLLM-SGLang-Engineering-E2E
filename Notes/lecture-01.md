@@ -17,7 +17,7 @@ $$
 \end{align}
 $$
 
-* Num of heads (GPA) = $d_{head}=\frac{32}{4}=8$
+* Num of heads (GPA) = $n_{head}=\frac{32}{4}=8$
 
 ***
 
