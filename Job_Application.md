@@ -16,6 +16,7 @@ https://careers.aramco.com/expat_uk/job/AIMLLLM-Systems-Engineer-Enterprise-AI-P
 |---|---|---|
 | [Title:  AI/ML/LLM Systems Engineer - Enterprise AI Platform Engineer - Aramco](https://careers.aramco.com/expat_uk/job/AIMLLLM-Systems-Engineer-Enterprise-AI-Platform-Engineer/857193423/)| Applied ||
 | [Title:  Computational Research Expert (AI Specialist)](https://careers.aramco.com/expat_uk/job/Computational-Research-Expert-%28AI-Specialist%29/857461823/) | Applied ||
+|https://www.amcompute.com/jobs/research-ml|||
 | [GROW](https://jobs.gem.com/groq) | | |
 | [Together AI](https://www.together.ai/) | | |
 | [Thinking Machines](https://jobs.ashbyhq.com/ThinkingMachines) | | |
